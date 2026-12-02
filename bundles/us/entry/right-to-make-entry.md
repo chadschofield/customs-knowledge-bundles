@@ -1,9 +1,9 @@
 ---
 type: Reference
 title: Right to Make Entry
-description: Only the owner, purchaser, or a licensed customs broker may file entry (19 U.S.C. 1484) — nominal consignees must appoint brokers, and foreign IORs face new restrictions.
+description: Only the owner, purchaser, or a licensed customs broker may file entry (19 U.S.C. 1484) — nominal consignees must appoint brokers, and from 2027-01-05 foreign IORs need CTPAT validation or a CTPAT broker (19 CFR 141.21).
 tags: [right-to-make-entry, importer-of-record, broker, section-484]
-timestamp: 2026-11-04T21:00:00Z
+timestamp: 2026-12-02T21:00:00Z
 ---
 
 Section 484 of the Tariff Act (19 U.S.C. 1484) restricts who may make entry:
@@ -30,7 +30,7 @@ this rule.
 | [Postal IMDW filing](/entry/postal-informal-entry-imdw.md) (from 2026-07-24) | Filer must have the right to make entry; in practice a **licensed US broker** — non-broker "Qualified Parties" are out. Foreign postal operators, USPS, forwarders, and carriers must engage one. |
 | [Entry Type 13 test](/entry/entry-type-13-test.md) (from 2026-09-22) | Consignee-participants (FPOs, USPS, forwarders, carriers) must appoint a licensed broker who acts as **IOR**, obligating the broker's bond. |
 | Non-postal [Entry Type 11](/entry/entry-types.md) | Owner, purchaser, or broker files — same as always, but volumes that previously cleared off the manifest now need a filer with entry rights. |
-| [EO 14411](/enforcement/eo-14411-enforcement.md) (from 2026-11-30) | **Foreign IORs are prohibited from informal entry** entirely, face asset/bonding minimums, and need CTPAT validation (their own or their broker's) for formal entry. |
+| [Foreign-IOR IFR](/sources/ifr-foreign-importers-of-record.md) under [EO 14411](/enforcement/eo-14411-enforcement.md) (from **2027-01-05**) | A **foreign IOR** (one that fails the new 19 CFR 110.2 U.S.-IOR test) can make formal entry or ET11/12/13 informal entry only if it is **CTPAT-validated**, or through a **CTPAT-validated broker** that makes the entry or acts as IOR. A broker acting as IOR for a principal that would be a foreign IOR must be CTPAT-validated. Every entry declares U.S.-IOR status, and brokers must verify it (§ 111.29(a)(2); full compliance by 2027-05-06). The EO's outright informal-entry ban and asset/bond minimums are **not** in the rule yet. |
 
 An importer must also have a CBP Form 5106 importer identity record in ACE;
 brokers file against it, and [EO 14411](/enforcement/eo-14411-enforcement.md)
@@ -76,3 +76,4 @@ forwarder. Reestablishment goes through IORProgram@cbp.dhs.gov
 [4] [CSMS # 69056621 — reactivating a deactivated IOR in ACE](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41db86d)
 [5] [CSMS # 69241265 — "Inactive for Entry Purposes" status live 2026-07-16](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/42089b1)
 [6] [Notice — Accuracy of IOR data submitted to CBP (FR 2026-16911)](/sources/notice-ior-data-accuracy.md)
+[7] [IFR — Heightened Requirements for Foreign Importers of Record (FR 2026-22735)](/sources/ifr-foreign-importers-of-record.md)

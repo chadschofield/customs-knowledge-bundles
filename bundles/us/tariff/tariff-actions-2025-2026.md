@@ -3,10 +3,10 @@ type: Regulatory Change
 title: Tariff Actions 2025–2026
 description: IEEPA tariffs struck down (Feb 2026) and now being refunded via CAPE, the expired 10% Section 122 surcharge, and the live successor regime — Section 232 metals, pharmaceuticals and drones, Section 301 Brazil and the 60-economy forced-labor action, Section 338 Canada and its escalation to import exclusions, and the Section 201 quartz safeguard.
 tags: [tariffs, ieepa, section-122, section-301, section-232, section-338, section-201, canada, forced-labor, pharmaceuticals, drones, import-exclusion, regulatory-change]
-timestamp: 2026-11-04T21:00:00Z
+timestamp: 2026-12-02T21:00:00Z
 ---
 
-> **Volatility warning (as of 2026-11-04).** This is the fastest-moving topic
+> **Volatility warning (as of 2026-12-02).** This is the fastest-moving topic
 > in the bundle. Section 232 duties are live and expanding (metals;
 > **patented pharmaceuticals** for all companies since 2026-09-29;
 > **drones and drone parts** from 2026-09-03 with a second stage
@@ -15,7 +15,8 @@ timestamp: 2026-11-04T21:00:00Z
 > of 50% on certain goods of Canada apply since 2026-08-22, were rescoped
 > 2026-09-15 and 2026-10-30, and since **2026-09-29** part of that scope is
 > **excluded from importation** outright; a **Section 201 safeguard on quartz surface
-> products** started 2026-08-05; IEEPA refunds are mid-rollout. Verify against current Federal
+> products** started 2026-08-05; **Section 232 polysilicon** duties start
+> 2026-12-04; IEEPA refunds are mid-rollout. Verify against current Federal
 > Register notices, CBP CSMS messages, and the latest
 > [HTS revision](/tariff/hts.md) before quoting rates.
 
@@ -68,8 +69,22 @@ classifications**, not as a flat surcharge, so 10-digit
   flags for importing far above its historic volumes, or a new IOR over the
   weekly limits, is **barred from entering covered polysilicon products until
   2026-12-04**. Warehousing is allowed, and waivers go through Commerce
-  (CSMS # 69994928). No polysilicon Chapter 99 headings appear in
-  2026HTSRev19. Watch item only.
+  (CSMS # 69994928).
+  The **duties themselves take effect 2026-12-04**, built on **minimum
+  import prices** (CSMS # 70422566).
+  - Polysilicon (**2804.61.00**) has a floor of **$21/kg**.
+  - Solar cells (**8541.42.00**) have a floor of **$0.22/W**.
+  - Below the floor, the duty is the difference between the total minimum
+    import price (floor × quantity) and the entered value. At or above the
+    floor, it is zero.
+  - New Appendix F duty computation codes **L** (difference to the minimum
+    price) and **M** (specific tariff equal to the minimum price) carry it;
+    see [Entry Summary Filing](/ace-filing/entry-summary-filing.md).
+  - The Chapter 99 lines CBP opened in CERT on 2026-11-12 (9903.45.43,
+    .45, .47, …) are **simulated and unofficial**.
+  - The production headings are not in 2026HTSRev23 and were not confirmed
+    as of 2026-12-02. Check the latest HTS revision and CSMS before filing.
+  - Mostly industrial goods, but cells can turn up in parcel traffic.
 - **Section 301** (unfair trade practices) — **live, two actions**. USTR
   imposed **25% on all products of Brazil** effective **2026-07-22**
   (91 FR 45516; heading 9903.05.01, exemptions 9903.05.02–.09 including an
@@ -80,7 +95,8 @@ classifications**, not as a flat surcharge, so 10-digit
   Historically China-focused lists continue; Large Civil Aircraft lines
   refreshed in 2026 HSUs. Five China product exclusions under 9903.88.69 were
   re-mapped to the 2026-07-01 statistical-line changes (91 FR 56538 and
-  91 FR 64211). The
+  91 FR 64211). USTR then **extended all 178 remaining China exclusions
+  through 2027-01-09** (91 FR 72610, 2026-11-10; HSU 2627). The
   PSC refund route for entries in the gap is in
   [Entry Summary Filing](/ace-filing/entry-summary-filing.md).
 - **Section 338** (discrimination against U.S. commerce, 19 U.S.C. 1338) —
@@ -338,3 +354,6 @@ see [IEEPA Duty Refunds & the CAPE Tool](/tariff/ieepa-refunds-cape.md).
 [13] [CSMS # 69994928 — polysilicon import ban under Proclamation 11052](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/42c09b0)
 [14] [CSMS # 69990649 — Section 301 China conforming amendment](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/42bf8f9)
 [15] [CSMS # 70261629 — updated Section 301 China conforming amendment (fifth exclusion)](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4301b7d)
+[16] [CSMS # 70422566 — Section 232 polysilicon minimum import prices in CERT; duties effective 2026-12-04](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4329026)
+[17] [Notice — Section 301 China product exclusions extended to 2027-01-09 (91 FR 72610)](https://www.federalregister.gov/d/2026-22925)
+[18] [CSMS # 70435061 — HSU 2627: Section 301 China exclusion extensions](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/432c0f5)

@@ -3,7 +3,7 @@ type: Regulatory Change
 title: Regulatory Watch
 description: Rolling record of recent operative CBP/CSMS announcements affecting this bundle — newest first; entries leave the list once fully absorbed into concepts and no longer time-critical.
 tags: [watch, csms, monitoring]
-timestamp: 2026-11-04T21:00:00Z
+timestamp: 2026-12-02T21:00:00Z
 ---
 
 Dated one-liners of recent regulatory and operational announcements — mostly
@@ -16,30 +16,77 @@ bulletin.
 
 # Watch List
 
-## 2026-09-18 → 12-01 → 11-30 — EO 14411 implementation: IOR voiding live, disclosure ANPRM open, foreign-IOR rule pending
+## 2027-01-05 → 05-06 — Foreign-IOR rule: CTPAT condition live 01-05, broker verification by 05-06
 
-Caught by the Federal Register backfill. Neither item appeared in CSMS:
+The EO 14411 §2 interim final rule
+([91 FR 69977, CBP Dec. 26-19](/sources/ifr-foreign-importers-of-record.md),
+published 2026-11-06) takes effect **2027-01-05**:
 
-- **IOR numbers voided for inaccurate 5106 data, from 2026-09-18**
-  ([91 FR 53627](/sources/notice-ior-data-accuracy.md)). The address,
-  email, phone and EIN must be the IOR's own, and brokers need a POA
-  executed directly with the IOR. CBP is reviewing every IOR record on
-  file.
-- **Supply-chain disclosure ANPRM, comments close 2026-12-01**
-  ([91 FR 56408](/sources/anprm-supply-chain-visibility.md)). It covers
-  foreign export documentation, replacing the MID or mandating GBIs,
-  foreign tax IDs, marketplace and final-delivery-party identification,
-  and earlier entry filing.
-- **Still pending:** the EO's **2026-11-30** deadline to bar foreign IORs
-  from informal entry, require CTPAT or a CTPAT broker, and set
-  asset/bonding minimums. No implementing document had appeared as of
-  2026-11-04.
+- A new **19 CFR Part 110** defines **U.S. vs. foreign IOR**. A U.S.
+  entity must be U.S. organized and located, and either at least 51% owned
+  and controlled by citizens or LPRs, or own significant U.S. real
+  property.
+- A **foreign IOR** may make formal or **ET11/12/13** informal entry only
+  if it is **CTPAT-validated** or uses a **CTPAT-validated broker**.
+- Every entry and summary **declares U.S.-IOR status**. A non-CTPAT broker
+  acting as IOR names the principal on the POA.
+- **ACE:** three new 3461/7501 fields with rejects from 2027-01-05
+  (CSMS # 70381183). The ES rev 112 15-record and Cargo Release v41.1 SE-20
+  drafts have been in CERT since 2026-11-12 (CSMS # 70409426, # 70449794).
+- **Brokers:** must verify each client's U.S.-IOR status (§ 111.29(a)(2)).
+  Delayed-compliance requests close 2027-01-05, and **everyone must comply
+  by 2027-05-06**. Comments are due 2027-01-05.
+- **Deferred:** the outright informal-entry ban, which CBP will monitor
+  and may adopt in the final rule, the bond and asset minimums, and the
+  penalty floor.
+
+Also under EO 14411:
+
+- **IOR voiding** has been live since 2026-09-18
+  ([91 FR 53627](/sources/notice-ior-data-accuracy.md)).
+- The **supply-chain disclosure ANPRM** comment period was extended to
+  **2027-01-15** ([91 FR 76652](https://www.federalregister.gov/d/2026-24149);
+  [ANPRM](/sources/anprm-supply-chain-visibility.md)).
 
 Reflected in [EO 14411](/enforcement/eo-14411-enforcement.md),
-[Right to Make Entry](/entry/right-to-make-entry.md) and
+[Right to Make Entry](/entry/right-to-make-entry.md),
+[Entry Types](/entry/entry-types.md),
+[Entry Type 13 Test](/entry/entry-type-13-test.md),
+[Customs Bonds](/entry/bonds.md),
+[Entry Summary Filing](/ace-filing/entry-summary-filing.md),
+[Cargo Release Filing](/ace-filing/cargo-release.md) and
 [5106 / MID](/ace-filing/importer-manufacturer-ids.md). Status: **watch**.
-Watch for the foreign-IOR rule around 11-30, the ANPRM's follow-on NPRM,
-and any voiding-related CSMS.
+
+Watch for:
+- the final version of the ES and cargo release CATAIRs before 01-05;
+- CBP guidance on whether the emailed **IMDW** is covered (the rule names
+  only 3461/7501 filings);
+- the final rule and any informal-entry ban;
+- a separate bond, asset or penalty-floor rule;
+- the ANPRM's follow-on NPRM.
+
+## 2026-12-04 — Section 232 polysilicon duties: minimum import prices
+
+Proclamation 11052 duties take effect on **2026-12-04**
+(CSMS # 70422566). They are built on minimum import prices: **$21/kg**
+for polysilicon (2804.61.00) and **$0.22/W** for cells (8541.42.00). The
+duty is the shortfall below the floor, using new Appendix F duty
+computation codes **L** and **M**. The Chapter 99 lines open in CERT are
+simulated, and the production headings were not confirmed as of
+2026-12-02 (not in 2026HTSRev23). The anti-stockpiling import ban ends the
+same day. Reflected in
+[Tariff Actions 2025–2026](/tariff/tariff-actions-2025-2026.md) and
+[Entry Summary Filing](/ace-filing/entry-summary-filing.md). Status:
+**watch**. Look for the production headings in a CSMS, an HSU or HTS Rev
+24.
+
+## 2026-12-17 — Auto-parts offset license: new format
+
+ES CATAIR draft **rev 113** gives the 54-record type 11 (Auto Parts Offset
+License) a new 11-character alphanumeric format. It reached CERT on
+2026-12-03 and goes to **PROD on 2026-12-17** (CSMS # 70526129). Reflected
+in [Entry Summary Filing](/ace-filing/entry-summary-filing.md). Status:
+**absorbed**. Prune after 12-17.
 
 ## 2026-10-22 → 2027-01-20 — Postal compliance cliff extended; ET13 PGA data optional; permanent regime proposed
 
@@ -134,14 +181,13 @@ published error dictionary as of the last check; cbp.gov blocked the
 
 ## 2026-09-24 → 12-04 — Polysilicon: stockpiling import ban
 
-Commerce's Temporary Final Rule under Section 232 Proclamation 11052
+The ban ends as the duties start (see the 12-04 entry above). Commerce's Temporary Final Rule under Section 232 Proclamation 11052
 (91 FR 51975; FR 2026-19537) lets Commerce bar an IOR that it flags for
 importing far above its historic volumes, or a new IOR above the weekly
 limits, from entering covered polysilicon products **until 2026-12-04**.
 Warehousing is allowed, and waivers go through Commerce (CSMS # 69994928).
 Noted in [Tariff Actions 2025–2026](/tariff/tariff-actions-2025-2026.md).
-Status: **watch item only**. It's industrial product, out of scope for
-parcel traffic, but watch for Proclamation 11052 duty headings.
+Status: **absorbed**. Prune once the 12-04 duties entry is settled.
 
 ## 2026-09-23 — Section 301 China exclusions re-mapped to new stat lines
 
@@ -150,9 +196,14 @@ USTR's conforming amendments (91 FR 56538, then 91 FR 64211) point five
 parts, 3926.90.99xx plastics, and 8479.90.9591). ACE accepted the first four
 from 2026-09-23 noon and the fifth from 2026-10-23 6 p.m. Entries from 07-01
 that paid 301 duties in the meantime can be refunded by **PSC**
-(CSMS # 69990649, # 70261629). Reflected in
-[Entry Summary Filing](/ace-filing/entry-summary-filing.md). Status:
+(CSMS # 69990649, # 70261629). USTR then extended **all 178 remaining
+China exclusions through 2027-01-09**
+([91 FR 72610](https://www.federalregister.gov/d/2026-22925); HSU 2627,
+CSMS # 70435061). Reflected in
+[Entry Summary Filing](/ace-filing/entry-summary-filing.md) and
+[Tariff Actions](/tariff/tariff-actions-2025-2026.md). Status:
 **absorbed**. The refund depends on the PSC window, which is time-critical.
+Watch for a further extension, or a lapse, at **2027-01-09**.
 
 ## 2026-09-03 / 2027-02-09 — Section 232 reaches drones
 
@@ -325,13 +376,14 @@ lists archived as a [source](/sources/csms-section-232-metals.md).
 
 ## Ongoing — recurring feeds folded into concepts
 
-- **Harmonized System Updates (HSU 2607–2626):** ACE tariff-record loads,
+- **Harmonized System Updates (HSU 2607–2627):** ACE tariff-record loads,
   absorbed by the [HTS](/tariff/hts.md) JSON refresh. The ones that load a
   trade action (2621/2624 Section 338, 2623 Section 232 drones, 2625
   Section 232 pharma) are cited with that action. 2625 also moved CPSC
   flags (see [CPSC eFiling](/ace-filing/cpsc-efiling.md)). 2626 carried
   Section 232 metals records for producers committing to new U.S. steel or
-  aluminum production (FR 2026-07987).
+  aluminum production (FR 2026-07987). 2627 carried the Section 301 China
+  exclusion extensions to 2027-01-09.
 - **Commodity quota bulletins** (cotton TRQ openings, etc.): out of scope
   for parcel traffic; now dropped by the feed filter.
 - **Entry-summary error dictionary additions** (864, F865, F60D, 876, F875,

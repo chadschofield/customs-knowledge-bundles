@@ -3,7 +3,7 @@ type: Process
 title: Importer & Manufacturer Identity Filing (5106 / MID)
 description: Creating and updating the identity records entries depend on — importer/consignee (CBP Form 5106) records and manufacturer (MID) records via ABI.
 tags: [5106, mid, importer-of-record, consignee, manufacturer, abi, catair, process]
-timestamp: 2026-11-04T21:00:00Z
+timestamp: 2026-12-02T21:00:00Z
 ---
 
 Two identity files in ACE underpin every entry: the **Importer/Consignee
@@ -24,7 +24,10 @@ an entry naming a party without a valid record rejects.
   deactivating an IOR now surfaces as cargo-release error 333
   ([Cargo Release Filing](/ace-filing/cargo-release.md)), and
   [EO 14411](/enforcement/eo-14411-enforcement.md) directs tighter vetting of
-  exactly these records for foreign importers.
+  exactly these records for foreign importers. From **2027-01-05** a
+  non-CTPAT broker acting as IOR must report the **principal's IOR number**,
+  linked to the principal's own 5106
+  ([foreign-IOR IFR](/sources/ifr-foreign-importers-of-record.md), § 141.22(a)(2)).
 - **Accuracy is enforced by voiding (from 2026-09-18).** CBP voids IOR
   numbers with inaccurate 5106 data
   ([91 FR 53627](/sources/notice-ior-data-accuracy.md)). Software that
@@ -43,7 +46,7 @@ an entry naming a party without a valid record rejects.
   MID creation part of the filing pipeline.
 - **The MID may be replaced.** The EO 14411
   [supply-chain ANPRM](/sources/anprm-supply-chain-visibility.md) (comments
-  close 2026-12-01) calls the MID non-unique and too late in the process. It
+  extended to 2027-01-15) calls the MID non-unique and too late in the process. It
   asks whether to replace it with full manufacturer, shipper and exporter
   identity, mandatory Global Business Identifiers, or foreign tax IDs,
   provided at entry and possibly on the manifest.
@@ -55,3 +58,4 @@ an entry naming a party without a valid record rejects.
 [3] [Add Manufacturer Name & Address (MID), v3.0](/sources/catair-add-manufacturer-mid.md)
 [4] [Notice — Accuracy of IOR data submitted to CBP (FR 2026-16911)](/sources/notice-ior-data-accuracy.md)
 [5] [ANPRM — Heightened Import Disclosures for Supply Chain Visibility (FR 2026-17926)](/sources/anprm-supply-chain-visibility.md)
+[6] [IFR — Heightened Requirements for Foreign Importers of Record (FR 2026-22735)](/sources/ifr-foreign-importers-of-record.md)

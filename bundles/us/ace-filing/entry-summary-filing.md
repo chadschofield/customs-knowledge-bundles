@@ -3,7 +3,7 @@ type: Process
 title: Entry Summary Filing (AE/AX)
 description: The technical side of filing CBP Form 7501 data — AE/AX record formats (rev 111 current, with Entry Type 13 and FY27 user fees), UC status notifications, the error dictionary, and census warning overrides.
 tags: [entry-summary, ae, ax, abi, catair, 7501, process]
-timestamp: 2026-11-04T21:00:00Z
+timestamp: 2026-12-02T21:00:00Z
 ---
 
 The **Entry Summary Create/Update (AE/AX)** CATAIR chapter defines the record
@@ -44,7 +44,10 @@ The current-capabilities chapter at the time of writing is the **September
   HTS lines; see [Tariff Actions 2025–2026](/tariff/tariff-actions-2025-2026.md)
   for the Section 232 context. Deployed to production 2025-09-11 per the
   chapter's change table. From **2026-07-18** the license is actively
-  validated (errors F866/F861 below).
+  validated (errors F866/F861 below). Draft **rev 113** gives the
+  54-record type 11 license a **new 11-character alphanumeric format**,
+  deploying to CERT on 2026-12-03 and to **PROD on 2026-12-17**
+  (CSMS # 70526129).
 - **Copper smelt & cast reporting** (Proclamation 11021, CSMS # 69252300):
   effective **2026-07-30** (CERT 2026-07-16), entry summary lines for copper
   articles under HTS **8544.42.10 / .20 / .90 and 8544.49.10** (insulated
@@ -75,7 +78,39 @@ The current-capabilities chapter at the time of writing is the **September
   first four from **2026-09-23 noon** and the fifth from **2026-10-23
   6 p.m.** For entries from 07-01 that paid Section 301 China duties before
   ACE could accept the exclusion, file a **PSC** to get the refund, or a
-  protest if the PSC window has closed.
+  protest if the PSC window has closed. USTR has since extended **all 178
+  remaining China exclusions through 2027-01-09 11:59 p.m. ET**
+  ([91 FR 72610](https://www.federalregister.gov/d/2026-22925); ACE records
+  via HSU 2627, CSMS # 70435061).
+- **Foreign-IOR enhancement** (CERT 2026-11-12, **PROD 2027-01-05**;
+  CSMS # 70409426, # 70449794). It implements the
+  [foreign-IOR IFR](/sources/ifr-foreign-importers-of-record.md). Draft
+  **rev 112** adds three fields to the **15-record**: **U.S. Importer of
+  Record Indicator**, **Broker Acting as IOR Indicator** and **Principal on
+  Power of Attorney**. The ES Query (v28), the Error Dictionary (v56) and
+  the cargo-manifest/in-bond/entry-status query are updated to match. The
+  rules for the three fields, which also appear on Form 3461, come from
+  CSMS # 70381183:
+  - **U.S. IOR = Y** when the IOR, or the principal where a broker acts as
+    IOR, meets 19 CFR 110.2.
+  - **Acting on behalf of = Y** when the broker lists itself as both filer
+    and IOR for a principal.
+  - **Principal on POA** is required when a **non-CTPAT broker** acts as
+    IOR. It is the principal's IOR number, linked to its 5106.
+  - From 2027-01-05, ACE **rejects** a foreign IOR filing without CTPAT
+    validation or a CTPAT broker, and a non-CTPAT broker-as-IOR filing that
+    omits the principal.
+- **Section 232 polysilicon minimum import prices** (CSMS # 70422566). Two
+  new duty computation codes go into **Appendix F**:
+  - **L** is a specific tariff equal to the difference between the entered
+    value and the minimum import price. The tariff is zero when the per-unit
+    value is at or above the floor.
+  - **M** is a specific tariff equal to the applicable minimum import
+    price.
+
+  CERT testing has used simulated, unofficial Chapter 99 lines since
+  2026-11-12. The duties are live from **2026-12-04**; see
+  [Tariff Actions](/tariff/tariff-actions-2025-2026.md).
 - **Rev 106–107** (2025) carried the FY26 customs user-fee adjustments and
   Global Business Identifier "Test" renaming.
 
@@ -148,3 +183,10 @@ number construction and duty computation formulas are in the
 [18] [CSMS # 69990649 — Section 301 China conforming amendment](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/42bf8f9)
 [19] [CSMS # 70261629 — updated Section 301 China conforming amendment (fifth exclusion)](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4301b7d)
 [20] [CSMS # 70086122 — CATAIR ES posted with FY27 user fees, effective 2026-10-01](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/42d6dea)
+[21] [CSMS # 70526129 — ES CATAIR rev 113: new auto-parts offset license format, PROD 2026-12-17](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43424b1)
+[22] [CSMS # 70409426 — foreign-IOR CATAIRs and error dictionaries, PROD 2027-01-05](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4325cd2)
+[23] [CSMS # 70449794 — cargo manifest/in-bond/entry status query guide for the foreign-IOR enhancement](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/432fa82)
+[24] [CSMS # 70381183 — new 3461/7501 data fields under the foreign-IOR IFR](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/431ee7f)
+[25] [IFR — Heightened Requirements for Foreign Importers of Record (FR 2026-22735)](/sources/ifr-foreign-importers-of-record.md)
+[26] [CSMS # 70422566 — polysilicon minimum import price testing; Appendix F codes L and M](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4329026)
+[27] [CSMS # 70435061 — HSU 2627: Section 301 China exclusion extensions](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/432c0f5)

@@ -1,5 +1,24 @@
 # US Bundle Update Log
 
+## 2026-12-02
+
+* **Triage**: Worked the 18-item queue: 15 CSMS messages (2026-11-05 → 11-25) and 3 Federal Register documents. The headline is the **foreign-IOR interim final rule** ([91 FR 69977, CBP Dec. 26-19](/sources/ifr-foreign-importers-of-record.md), published 2026-11-06, effective **2027-01-05**), which implements EO 14411 §2. The bundle still said no rule had appeared and that foreign IORs would lose informal entry on 2026-11-30.
+  * The rule is narrower than the EO. A new **19 CFR Part 110** defines U.S. vs. foreign IOR. A foreign IOR may make formal or **ET11/12/13** entry only if it is CTPAT-validated or uses a **CTPAT-validated broker** (§ 141.21).
+  * Every entry declares U.S.-IOR status (§ 141.22), and brokers must verify it (§ 111.29(a)(2); full compliance by 2027-05-06).
+  * The outright informal-entry ban, the bond and asset minimums, and the penalty floor are **deferred**.
+  * ACE plumbing: three new 3461/7501 fields with rejects from 01-05 (CSMS # 70381183), plus the ES rev 112 15-record and Cargo Release v41.1 SE-20 drafts in CERT since 11-12 (# 70409426, # 70449794).
+  * The rule is distilled into EO 14411, Right to Make Entry, Entry Types, the De Minimis timeline, ET13 (which flags the IMDW's unclear status), Bonds, Entry Summary Filing, Cargo Release and 5106/MID, with a new [Regulatory Watch](/regulatory-watch.md) entry replacing the "pending" one.
+* **Triage, other operative items**:
+  * The **supply-chain ANPRM** comment period is extended to **2027-01-15** (91 FR 76652). The PDF is archived with the [ANPRM stub](/sources/anprm-supply-chain-visibility.md).
+  * **Section 232 polysilicon duties start 2026-12-04**. They work through minimum import prices ($21/kg polysilicon, $0.22/W cells) and new Appendix F duty computation codes L and M (# 70422566). The production Ch. 99 headings were not confirmed: only simulated CERT lines exist, and nothing is in HTS Rev 23.
+  * The **auto-parts offset license** gets a new 11-character format (ES rev 113, PROD 2026-12-17, # 70526129).
+  * **HSU 2627** carries USTR's extension of all 178 Section 301 China exclusions to **2027-01-09** (91 FR 72610, verified via the FR API; # 70435061).
+* **Dismissed**:
+  * Already absorbed: the broker permit fee (# 70431575).
+  * Admin and UI: Protest UI refresh (# 70449396), ACE deployment schedule (# 70475682), broker CE/TSR reminder (# 70373554), ACE Portal account mergers (# 70362316).
+  * Out of scope: rail instruments-of-international-traffic reminder (# 70460453), softwood lumber assessment (# 70430751), Jones Act waiver extension (# 70435180), the truck export manifest test correction (FR C1-2026-19414), and the used-vehicle export DIS pilot renewal (FR 2026-22728).
+  * Deny filters were added for "jones act" and "development and deployment schedule" (CSMS), and for "export manifest" and "used self-propelled vehicles" (FR).
+
 ## 2026-11-30
 
 * **Update**: Auto-refreshed the eCFR Title 19 XML to point-in-time 2026-11-25 (latest amendment 2026-11-23).

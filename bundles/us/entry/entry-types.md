@@ -3,7 +3,7 @@ type: Reference
 title: Entry Types & Pathways
 description: Formal vs informal entry, the ACE entry-type codes relevant to parcel logistics, and which pathway applies by mode and value after the de minimis suspension.
 tags: [entry, entry-types, informal-entry, formal-entry, et11, et13, et86]
-timestamp: 2026-07-03T19:00:00Z
+timestamp: 2026-12-02T21:00:00Z
 ---
 
 # The Two Statutory Tracks
@@ -41,9 +41,12 @@ and HTSUS Chapter 98/99 goods have transition rules — see the
 [eligibility matrix](/entry/postal-informal-entry-imdw.md).
 
 Who may file any of these is constrained by
-[Right to Make Entry](/entry/right-to-make-entry.md); foreign importers of
-record lose informal entry entirely on 2026-11-30 under
-[EO 14411](/enforcement/eo-14411-enforcement.md).
+[Right to Make Entry](/entry/right-to-make-entry.md). From **2027-01-05**,
+foreign importers of record can file ET11/12/13 informal entry or formal
+entry only if they are CTPAT-validated or use a CTPAT-validated broker
+([19 CFR 141.21](/sources/ifr-foreign-importers-of-record.md)). The
+outright informal-entry ban directed by
+[EO 14411](/enforcement/eo-14411-enforcement.md) was deferred.
 
 # Citations
 
@@ -51,3 +54,4 @@ record lose informal entry entirely on 2026-11-30 under
 [2] [IFR — mail de minimis suspension & postal informal entry (FR 2026-12669)](/sources/ifr-mail-de-minimis.md)
 [3] [General notice — Entry Type 13 test (FR 2026-12668)](/sources/notice-entry-type-13.md)
 [4] [ACE Entry Summary Business Process document v12.0](/sources/ace-esbp-v12.md)
+[5] [IFR — Heightened Requirements for Foreign Importers of Record (FR 2026-22735)](/sources/ifr-foreign-importers-of-record.md)

@@ -1,15 +1,17 @@
 ---
 type: Source Document
 title: ANPRM — Heightened Import Disclosures for Supply Chain Visibility
-description: CBP advance notice of proposed rulemaking (FR Doc 2026-17926, 91 FR 56408, published 2026-09-02; comments close 2026-12-01) implementing EO 14411 §3 — foreign export documentation, MID replacement and global business identifiers, and supply-chain tracing.
+description: CBP advance notice of proposed rulemaking (FR Doc 2026-17926, 91 FR 56408, published 2026-09-02; comments extended to 2027-01-15 by FR Doc 2026-24149) implementing EO 14411 §3 — foreign export documentation, MID replacement and global business identifiers, and supply-chain tracing.
 resource: https://www.federalregister.gov/d/2026-17926
 tags: [source, anprm, eo-14411, supply-chain, mid, gbi, disclosure]
-timestamp: 2026-11-04T21:00:00Z
+timestamp: 2026-12-02T21:00:00Z
 ---
 
 Advance notice of proposed rulemaking. **FR Doc 2026-17926**, **91 FR
-56408**, published 2026-09-02. **Comments are due 2026-12-01**; questions go
-to supplychainvisibility@cbp.dhs.gov. It implements **§3 of
+56408**, published 2026-09-02. Comments were originally due 2026-12-01.
+The deadline was extended 45 days to **2027-01-15** by **FR Doc 2026-24149**
+([91 FR 76652](https://www.federalregister.gov/d/2026-24149), published
+2026-11-27). Questions go to supplychainvisibility@cbp.dhs.gov. It implements **§3 of
 [EO 14411](eo-14411.md)** (heightened import disclosures). It proposes no
 regulatory text. It sets out CBP's options and asks **64 questions**, and the
 comments will shape a later NPRM. CBP also asks whether to phase any
@@ -40,7 +42,10 @@ The three proposal areas:
 - **Supply-chain tracing technology (Q46 onward):** novel tracing
   solutions, plus questions on economic impact.
 
-**Local file:** [files/anprm-supply-chain-visibility-fr-2026-17926.pdf](files/anprm-supply-chain-visibility-fr-2026-17926.pdf)
+**Local files:** [files/anprm-supply-chain-visibility-fr-2026-17926.pdf](files/anprm-supply-chain-visibility-fr-2026-17926.pdf)
+(the ANPRM) and
+[files/anprm-supply-chain-visibility-extension-fr-2026-24149.pdf](files/anprm-supply-chain-visibility-extension-fr-2026-24149.pdf)
+(the comment-period extension)
 
 **Distilled into:** [EO 14411 Customs Enforcement Overhaul](/enforcement/eo-14411-enforcement.md),
 [Importer & Manufacturer Identity Filing](/ace-filing/importer-manufacturer-ids.md)

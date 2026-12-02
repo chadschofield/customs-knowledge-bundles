@@ -3,7 +3,7 @@ type: Reference
 title: Customs Bonds
 description: Bond types securing US imports — basic importation and entry (19 CFR 113.62), international carrier (113.64), STB vs continuous — and where each became mandatory in 2025–2026.
 tags: [bonds, surety, compliance]
-timestamp: 2026-11-04T21:00:00Z
+timestamp: 2026-12-02T21:00:00Z
 ---
 
 A customs bond is a surety contract guaranteeing CBP the payment of duties,
@@ -64,7 +64,13 @@ obligated**. Brokers should price and risk-manage accordingly.
 2026-11-30) to set **minimum asset and bonding levels for importers of
 record**, restrict foreign IORs' use of continuous bonds (formal entry only
 with CBP authorization), and raise bond requirements on high-risk shipments.
-Expect rulemaking that changes bond sufficiency math for foreign shippers.
+CBP's first implementing rule, the
+[foreign-IOR IFR](/sources/ifr-foreign-importers-of-record.md) (effective
+2027-01-05), contains **none of the bond provisions**. It imposes a CTPAT
+condition on foreign IORs, and its U.S.-IOR test counts unencumbered
+"physical domestic assets" only as a verification factor. As of
+2026-12-02, expect a separate rulemaking to change the bond-sufficiency
+math for foreign shippers.
 
 # Citations
 
@@ -75,3 +81,4 @@ Expect rulemaking that changes bond sufficiency math for foreign shippers.
 [5] [Customs eBond Create/Update (CB/CX) CATAIR chapter, v1.9](/sources/catair-ebond-cb-cx.md)
 [6] [19 CFR full text — §§113.62–113.64 and 123.93 as amended by CBP Dec. 26-15](/sources/ecfr-title-19.md)
 [7] [NPRM — Low-Value Shipments (FR 2026-20650)](/sources/nprm-low-value-shipments.md)
+[8] [IFR — Heightened Requirements for Foreign Importers of Record (FR 2026-22735)](/sources/ifr-foreign-importers-of-record.md)

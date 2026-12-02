@@ -3,7 +3,7 @@ type: Process
 title: Entry Type 13 Test (Informal Mail Entry in ACE)
 description: Voluntary CBP test, live in ACE since 2026-09-22, of electronic informal entry for international mail — 12 data elements, PGA and Chapter 98/99 waivers, broker-as-IOR model, production record/error specs.
 tags: [postal, mail, et13, ace, informal-entry, test-program]
-timestamp: 2026-11-12T17:00:00Z
+timestamp: 2026-12-02T21:00:00Z
 ---
 
 CBP is testing **Entry Type 13 — Informal Mail Entry**, an electronic informal
@@ -48,6 +48,24 @@ CBP concludes it by Federal Register notice.
 
 Bond: basic importation & entry bond (STB or continuous) under 19 CFR 113.62
 — see [Customs Bonds](/entry/bonds.md).
+
+**Foreign-IOR condition (from 2027-01-05).** ET13 is one of the entry types
+covered by the [foreign-IOR IFR](/sources/ifr-foreign-importers-of-record.md)
+(19 CFR 141.21; footnote 23 names ET11, 12 and 13):
+
+- An owner or purchaser filing directly that fails the U.S.-IOR test
+  (19 CFR 110.2) must be **CTPAT-validated**, or must use a
+  CTPAT-validated broker.
+- In the broker-as-IOR pattern above, a principal that would be a foreign
+  IOR, such as a foreign postal operator or forwarder, needs a
+  **CTPAT-validated broker** acting as IOR.
+- A non-CTPAT broker can still act as IOR for a U.S. principal. It must
+  report the principal on the power of attorney and keep a U.S.-IOR
+  verification record (§§ 141.22(a)(2), 111.29(a)(2)).
+
+The IMDW is an emailed worksheet, not a 3461/7501 filing, and the rule
+does not name it. Its status under the rule is therefore unclear; ask
+ForeignIOR@cbp.dhs.gov before relying on an exemption.
 
 # The 12 Data Elements (transmitted in ACE by the IOR)
 
@@ -173,3 +191,4 @@ Both share 11 core fields. Differences:
 [16] [Notice — ET13 test modified: PGA data temporarily optional (FR 2026-21570)](/sources/notice-entry-type-13-modification.md)
 [17] [Final rule — postal compliance date extended to 2027-01-20 (FR 2026-21600)](/sources/rule-postal-compliance-extension.md)
 [18] [NPRM — Low-Value Shipments (FR 2026-20650)](/sources/nprm-low-value-shipments.md)
+[19] [IFR — Heightened Requirements for Foreign Importers of Record (FR 2026-22735)](/sources/ifr-foreign-importers-of-record.md)
