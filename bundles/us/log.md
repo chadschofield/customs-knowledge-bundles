@@ -1,5 +1,9 @@
 # US Bundle Update Log
 
+## 2026-12-03
+
+* **Update**: Refreshed the [De Minimis Suspension](/entry/de-minimis-suspension.md) status snapshot, which still dated from 2026-07-03 and listed the EO 14324 QP spreadsheet as the postal pathway. It now shows the IMDW and ET13 pathways, the 2027-01-05 foreign-IOR and 2027-01-20 postal-compliance dates, and the NPRM. A new paragraph says $800 no longer marks a clearance line below $2,500 and quotes the 19 CFR 145.31(b) mail suspension, checked against the local eCFR copy. Bumped the bundle-root `index.md` as-of date from 2026-08-03 to 2026-12-02 after a Federal Register API check found no CBP documents after 2026-11-27 that bear on it.
+
 ## 2026-12-02
 
 * **Triage**: Worked the 18-item queue: 15 CSMS messages (2026-11-05 → 11-25) and 3 Federal Register documents. The headline is the **foreign-IOR interim final rule** ([91 FR 69977, CBP Dec. 26-19](/sources/ifr-foreign-importers-of-record.md), published 2026-11-06, effective **2027-01-05**), which implements EO 14411 §2. The bundle still said no rule had appeared and that foreign IORs would lose informal entry on 2026-11-30.

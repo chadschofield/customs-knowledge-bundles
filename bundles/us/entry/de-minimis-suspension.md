@@ -3,7 +3,7 @@ type: Regulatory Change
 title: De Minimis Suspension
 description: The $800 duty-free de minimis exemption is suspended for all modes and countries, with statutory repeal effective 2027-07-01 — status, timeline, and surviving exemptions.
 tags: [de-minimis, section-321, postal, ecommerce, regulatory-change]
-timestamp: 2026-12-02T21:00:00Z
+timestamp: 2026-12-03T18:00:00Z
 ---
 
 The administrative *de minimis* exemption (19 U.S.C. 1321(a)(2)(C)) allowed
@@ -13,14 +13,26 @@ is now **suspended for all modes of transport and all countries**, and will be
 Pub. L. 119-21, § 70531(b)). Rules in force today are interim final rules with
 open comment periods — verify dates before relying on them.
 
-# Status Snapshot (as of 2026-07-03)
+# Status Snapshot (as of 2026-12-03)
 
 | Item | Status | Next change |
 |------|--------|-------------|
-| De minimis ($800, all modes) | **Suspended** | Statutory repeal 2027-07-01 |
-| Non-postal low-value pathway | **Entry Type 11** or formal; ET86 and release-from-manifest eliminated (2026-06-24) | — |
-| Postal pathway | EO 14324 interim QP spreadsheet | **IMDW** worksheet from 2026-07-24; [ET13 test](/entry/entry-type-13-test.md) from 2026-09-22 |
+| De minimis ($800, all modes) | **Suspended** indefinitely | Statutory repeal 2027-07-01 |
+| Non-postal low-value pathway | **Entry Type 11** or formal; ET86 and release-from-manifest eliminated (2026-06-24) | 2027-01-05: foreign IORs need CTPAT validation or a CTPAT broker ([foreign-IOR IFR](/sources/ifr-foreign-importers-of-record.md)) |
+| Postal pathway | [IMDW](/entry/postal-informal-entry-imdw.md) (since 2026-07-24), or voluntary [ET13](/entry/entry-type-13-test.md) (since 2026-09-22) | 2027-01-20: PGA / Ch. 98-99 / FTA mail must leave the IMDW; 2027-01-05: CTPAT condition for foreign IORs on ET13 |
+| Permanent regime | [Low-Value Shipments NPRM](/sources/nprm-low-value-shipments.md) proposed | Comments close 2026-12-07 |
 | Misuse penalties (OBBBA) | $5,000 first / $10,000 subsequent violation (since 2025-08-03) | — |
+
+**$800 no longer marks a clearance line.** Below the $2,500 informal-entry
+ceiling, a shipment's value doesn't change its pathway. Every mail item at
+$2,500 or less goes through the same bonded, broker-filed postal informal
+entry, and every non-postal one through ET11. Only the commodity routes a
+shipment to formal entry (see the
+[eligibility matrix](/entry/postal-informal-entry-imdw.md)). For mail,
+19 CFR 145.31 ("Importations not over $800 in value") is still in the CFR,
+but the mail IFR added paragraph (b), which suspends it until CBP announces
+otherwise in the Federal Register. The only value-based exemption left in
+the low-value range is the $100 bona fide gift (below).
 
 # Timeline
 
