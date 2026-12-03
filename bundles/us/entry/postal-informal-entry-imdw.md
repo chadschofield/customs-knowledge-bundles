@@ -3,7 +3,7 @@ type: Process
 title: Postal Informal Entry (IMDW)
 description: The mandatory postal informal entry process effective 2026-07-24 — broker-filed 14-field International Mail Duty Worksheet, bonds, monthly email filing, and Pay.gov payment.
 tags: [postal, mail, imdw, informal-entry, process]
-timestamp: 2026-11-12T17:00:00Z
+timestamp: 2026-12-03T19:00:00Z
 ---
 
 From **2026-07-24**, international mail shipments valued at **$2,500 or less**
@@ -27,6 +27,27 @@ unentered mail deemed abandoned after 15 days.
 | 1 | 2026-07-24 → | **IMDW**, 14 fields, licensed broker only, bond mandatory | **All applicable duties, taxes, and fees** |
 | 2 | 2026-09-22 → (voluntary) | [Entry Type 13](/entry/entry-type-13-test.md) in ACE, 12 elements | All applicable duties, taxes, and fees |
 | 3 | **2027-01-20** → (was 2026-10-22) | Compliance cliff: PGA / Ch. 98-99 / FTA mail must use formal entry or ET13. The date was extended by [91 FR 66638](/sources/rule-postal-compliance-extension.md) on the day the original deadline fell | — |
+
+# Who Prepares the Entry and Collects the Duty
+
+The transition moved duty collection from the US recipient at delivery to
+the sending side, before or soon after arrival. The $800 line has played no
+part since 2025-08-29: these rows apply to all mail of $2,500 or less (from
+2025-05-02 for China and Hong Kong, whose de minimis ended first).
+
+| Window | Entry prepared by | Duty paid by | Paid how and when |
+|--------|-------------------|--------------|-------------------|
+| Before 2025-08-29 (dutiable mail above $800) | A **CBP officer**, manually (old § 145.12(b)(1)) | The **recipient** | At the local post office, before taking the parcel; USPS collected for CBP |
+| 2025-08-29 → 2026-07-23 | A **Qualified Party** (QP spreadsheet) | The **shipper**, through the foreign post | Foreign post collected from the shipper and passed the duty to the QP, which paid CBP |
+| 2026-07-24 → | A party with the right to make entry, in practice a **licensed broker** (IMDW) | The filer, on its bond | **Pay.gov** by the 7th of the month after arrival (§ 145.12(b)(2)) |
+
+The current § 145.12(b) has no provision for a CBP-prepared entry paid at
+the post office. Who bears the cost in the end is a commercial matter:
+senders often build the duty into the price or charge it at checkout. The
+rule doesn't say whether USPS still collects in any residual case, such as
+mail arriving with no entry filed. The NPRM would instead treat unentered
+mail as abandoned after 15 days. How ET13 duties are paid isn't covered in
+this bundle.
 
 # Eligibility & Exclusions
 

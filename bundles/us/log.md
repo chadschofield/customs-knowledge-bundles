@@ -2,6 +2,7 @@
 
 ## 2026-12-03
 
+* **Update**: Added "Who Prepares the Entry and Collects the Duty" to [Postal Informal Entry (IMDW)](/entry/postal-informal-entry-imdw.md). The bundle didn't describe the pre-2025-08-29 model, in which a CBP officer prepared the entry and the recipient paid at the post office, so it couldn't answer whether USPS still collects duties. The new section is a three-row comparison drawn from the mail IFR's own account (FR 2026-12669) and the current 19 CFR 145.12(b) text. It notes as unconfirmed whether USPS still collects in residual cases.
 * **Update**: Refreshed the [De Minimis Suspension](/entry/de-minimis-suspension.md) status snapshot, which still dated from 2026-07-03 and listed the EO 14324 QP spreadsheet as the postal pathway. It now shows the IMDW and ET13 pathways, the 2027-01-05 foreign-IOR and 2027-01-20 postal-compliance dates, and the NPRM. A new paragraph says $800 no longer marks a clearance line below $2,500 and quotes the 19 CFR 145.31(b) mail suspension, checked against the local eCFR copy. Bumped the bundle-root `index.md` as-of date from 2026-08-03 to 2026-12-02 after a Federal Register API check found no CBP documents after 2026-11-27 that bear on it.
 
 ## 2026-12-02
