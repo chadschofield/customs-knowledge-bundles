@@ -1,5 +1,9 @@
 # US Bundle Update Log
 
+## 2026-12-07
+
+* **Update**: Auto-refreshed the eCFR Title 19 XML to point-in-time 2026-12-03 (latest amendment 2026-12-03).
+
 ## 2026-12-03
 
 * **Update**: Added "Who Prepares the Entry and Collects the Duty" to [Postal Informal Entry (IMDW)](/entry/postal-informal-entry-imdw.md). The bundle didn't describe the pre-2025-08-29 model, in which a CBP officer prepared the entry and the recipient paid at the post office, so it couldn't answer whether USPS still collects duties. The new section is a three-row comparison drawn from the mail IFR's own account (FR 2026-12669) and the current 19 CFR 145.12(b) text. It notes as unconfirmed whether USPS still collects in residual cases.

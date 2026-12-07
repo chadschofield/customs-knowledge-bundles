@@ -4,13 +4,13 @@ title: eCFR Title 19 — Customs Duties (full text XML)
 description: Complete point-in-time XML of 19 CFR from the eCFR Versioner API, auto-refreshed weekly — the Point-in-time line below and source-state.json carry the current as-of date.
 resource: https://www.ecfr.gov/current/title-19
 tags: [source, regulations, ecfr, title-19, auto-refreshed]
-timestamp: 2026-11-30T17:43:25Z
+timestamp: 2026-12-07T17:50:18Z
 ---
 
 Complete Title 19 ("Customs Duties") as one XML document from the eCFR
 Versioner API (`https://www.ecfr.gov/api/versioner/v1/full/{date}/title-19.xml`).
 
-**Point-in-time:** 2026-11-25 (latest amendment 2026-11-23; downloaded 2026-11-30)
+**Point-in-time:** 2026-12-03 (latest amendment 2026-12-03; downloaded 2026-12-07)
 
 The line above, the frontmatter timestamp, [source-state.json](source-state.json),
 and the [bundle log](/log.md) are maintained by `scripts/update_sources.py`
