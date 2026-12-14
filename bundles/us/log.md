@@ -1,5 +1,10 @@
 # US Bundle Update Log
 
+## 2026-12-14
+
+* **Update**: Auto-refreshed the eCFR Title 19 XML to point-in-time 2026-12-11 (latest amendment 2026-12-07).
+* **Update**: Auto-refreshed the HTS JSON export to 2026HTSRev24 (Revision 24 (2026), 35,819 records). Official full-revision PDF refreshed to Revision 24 (2026) (Publication 5828).
+
 ## 2026-12-07
 
 * **Update**: Auto-refreshed the eCFR Title 19 XML to point-in-time 2026-12-03 (latest amendment 2026-12-03).

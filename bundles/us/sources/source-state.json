@@ -1,19 +1,19 @@
 {
   "ecfr_title_19": {
-    "up_to_date_as_of": "2026-12-03",
-    "latest_amended_on": "2026-12-03",
-    "downloaded_at": "2026-12-07T17:50:18Z"
+    "up_to_date_as_of": "2026-12-11",
+    "latest_amended_on": "2026-12-07",
+    "downloaded_at": "2026-12-14T23:51:02Z"
   },
   "hts": {
-    "current_release": "2026HTSRev23",
-    "title": "Revision 23 (2026)",
-    "records": 35805,
-    "downloaded_at": "2026-11-12T19:38:21Z"
+    "current_release": "2026HTSRev24",
+    "title": "Revision 24 (2026)",
+    "records": 35819,
+    "downloaded_at": "2026-12-14T23:51:10Z"
   },
   "hts_pdf": {
-    "title": "Revision 23 (2026)",
-    "publication": "5814",
-    "bytes": 18806423,
-    "downloaded_at": "2026-11-12T19:38:25Z"
+    "title": "Revision 24 (2026)",
+    "publication": "5828",
+    "bytes": 18834644,
+    "downloaded_at": "2026-12-14T23:51:25Z"
   }
 }
