@@ -3,7 +3,7 @@ type: Regulatory Change
 title: EO 14411 — Customs Enforcement Overhaul
 description: Executive Order 14411 (signed 2026-06-03) tightens importer-of-record eligibility, restricts foreign IORs (CTPAT condition in force from 2027-01-05 via CBP Dec. 26-19), sets a 50% penalty floor, and mandates supply-chain disclosure on a 45/90/180-day clock.
 tags: [enforcement, eo-14411, importer-of-record, penalties, ctpat, regulatory-change]
-timestamp: 2026-12-02T21:00:00Z
+timestamp: 2026-12-15T18:00:00Z
 ---
 
 **Executive Order 14411 — "Strengthening Customs Enforcement"** (signed
@@ -83,10 +83,21 @@ rules. What has reached the Federal Register:
     before filing (§ 111.29(a)(2)), and keep the records for 5 years.
     Delayed-compliance requests close 2027-01-05, and every broker must
     comply by **2027-05-06**.
-  - **ACE enforcement starts 2027-01-05** through three new 3461/7501 data
-    fields and validations (CSMS # 70381183); the record-level detail is in
+  - **ACE validation starts 2027-01-05** through three new 3461/7501 data
+    fields (CSMS # 70381183); the record-level detail is in
     [Entry Summary Filing](/ace-filing/entry-summary-filing.md) and
     [Cargo Release Filing](/ace-filing/cargo-release.md).
+  - **CBP softened the start on 2026-12-11** (CSMS # 70652318) without
+    changing the rule or its effective date:
+    - **Phased enforcement.** The U.S./foreign IOR declaration is required
+      from 01-05, but ACE issues **warnings instead of rejects until
+      2027-05-05**.
+    - **Temporary broker exemption.** A foreign IOR may use a broker that
+      is **CTPAT certified** (accepted into the program but not yet
+      validated) as well as a validated one. CBP will set a cutoff date by
+      which the broker must have applied to CTPAT; none was announced as
+      of 2026-12-15.
+    - The message gives no end date for the certified-broker exemption.
 - **Supply-chain disclosure ANPRM (comments extended to 2027-01-15).** This is the
   §3 track (the 90-day disclosure items below). It covers foreign export
   documentation, replacing the MID with full party identity or mandatory
@@ -130,6 +141,11 @@ rules. What has reached the Federal Register:
   acts as IOR for a foreign principal, such as a foreign postal operator or
   forwarder: the broker must be CTPAT-validated. A non-CTPAT broker can
   keep serving U.S. IORs, but must verify each one and name the principal.
+- The first four months are softer than the rule reads. Until 2027-05-05
+  ACE warns rather than rejects, and a **CTPAT certified** broker is
+  enough for a foreign IOR. A broker that is not in CTPAT at all should
+  apply now: the exemption depends on an application cutoff date CBP has
+  yet to announce.
 - The flat informal-entry ban is deferred, not dropped. Plan for it to come
   back in the final rule, possibly once the
   [Low-Value Shipments](/sources/nprm-low-value-shipments.md) regime makes
@@ -150,3 +166,4 @@ rules. What has reached the Federal Register:
 [6] [IFR — Heightened Requirements for Foreign Importers of Record (FR 2026-22735)](/sources/ifr-foreign-importers-of-record.md)
 [7] [ANPRM comment-period extension (FR 2026-24149, 91 FR 76652)](https://www.federalregister.gov/d/2026-24149)
 [8] [CSMS # 70381183 — new 3461/7501 data fields under the foreign-IOR IFR](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/431ee7f)
+[9] [CSMS # 70652318 — flexibility for initial implementation of the foreign-IOR IFR](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e)

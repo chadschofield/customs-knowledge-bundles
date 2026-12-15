@@ -1,5 +1,21 @@
 # US Bundle Update Log
 
+## 2026-12-15
+
+* **Triage**: Worked the 12-item queue: 10 CSMS messages (2026-12-02 → 12-11) and 2 Federal Register documents. The headline is CBP's **flexibility for the foreign-IOR rule** ([CSMS # 70652318](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e), 2026-12-11; confirmed on cbp.gov the same week). The bundle said ACE would reject non-compliant foreign-IOR filings from 2027-01-05 and that only a CTPAT-validated broker would do.
+  * **Phased enforcement:** the U.S./foreign IOR declaration is still required from 2027-01-05, but ACE issues warnings instead of rejects until **2027-05-05**.
+  * **Temporary broker exemption:** a foreign IOR may use a **CTPAT certified** broker as well as a validated one. CBP has yet to announce the CTPAT-application cutoff date or how long the exemption lasts.
+  * The rule text and effective date are unchanged. The reminder message (CSMS # 70614528) confirms that the 2027-05-06 broker deadline will not be extended.
+  * **Error Dictionary v57** adds validation 895 and rewords 888, PROD 2027-01-05 (CSMS # 70573802).
+  * Distilled into the [IFR stub](/sources/ifr-foreign-importers-of-record.md), EO 14411, Right to Make Entry, Entry Types, ET13, the De Minimis timeline, Entry Summary Filing and Cargo Release, with the [Regulatory Watch](/regulatory-watch.md) entry rewritten.
+* **Triage, polysilicon**: CBP's filing guidance (CSMS # 70580692) confirms the production headings **9903.45.40–.53**, checked against 2026HTSRev24. The bundle described only the minimum-import-price duty with two floors. [Tariff Actions](/tariff/tariff-actions-2025-2026.md) now carries the full table: a separate 10–15% ad valorem duty, four floors ($21/kg, $100/kg, $0.22/W, $0.38/W, with modules newly in scope), the certified vs. uncertified heading pairs, and the stacking rules. [Entry Summary Filing](/ace-filing/entry-summary-filing.md) has the two-heading reporting rule and CBP's worked example. Two Commerce notices (91 FR 79933, 91 FR 80146) were verified via the FR API and cited.
+* **Dismissed**:
+  * Routine tariff-table housekeeping: HSU 2628 (non-expiring end dates, # 70574932) and HSU 2629 (2027 honey and mushroom assessment rates, # 70574968).
+  * Out of scope: the Spring 2027 broker exam moved to 2027-05-05 (# 70630384, FR 2026-25197), the user fee airport list (FR 2026-24804), and the quarterly Schedule K port codes (# 70595063).
+  * Outage noise: air manifest notification delays and their resolution (# 70594638, # 70596590).
+  * Deny filters were added for "delays in outbound notifications", "schedule k" and "broker license exam" (CSMS), and for "user fee airports" and "customs broker's license examination" (FR).
+* **Update**: Bumped the bundle-root `index.md` as-of date to 2026-12-15. A fresh CSMS poll and a Federal Register API check found nothing further from CBP through 2026-12-15.
+
 ## 2026-12-14
 
 * **Update**: Auto-refreshed the eCFR Title 19 XML to point-in-time 2026-12-11 (latest amendment 2026-12-07).

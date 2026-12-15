@@ -3,7 +3,7 @@ type: Process
 title: Entry Type 13 Test (Informal Mail Entry in ACE)
 description: Voluntary CBP test, live in ACE since 2026-09-22, of electronic informal entry for international mail — 12 data elements, PGA and Chapter 98/99 waivers, broker-as-IOR model, production record/error specs.
 tags: [postal, mail, et13, ace, informal-entry, test-program]
-timestamp: 2026-12-02T21:00:00Z
+timestamp: 2026-12-15T18:00:00Z
 ---
 
 CBP is testing **Entry Type 13 — Informal Mail Entry**, an electronic informal
@@ -62,6 +62,13 @@ covered by the [foreign-IOR IFR](/sources/ifr-foreign-importers-of-record.md)
 - A non-CTPAT broker can still act as IOR for a U.S. principal. It must
   report the principal on the power of attorney and keep a U.S.-IOR
   verification record (§§ 141.22(a)(2), 111.29(a)(2)).
+
+CBP is phasing this in (CSMS # 70652318, 2026-12-11). The U.S./foreign IOR
+declaration is required from 2027-01-05, but ACE warns instead of rejecting
+until **2027-05-05**. A foreign principal may also temporarily use a broker
+that is **CTPAT certified** but not yet validated, provided the broker
+applied to CTPAT by a cutoff date that CBP had not announced as of
+2026-12-15.
 
 The IMDW is an emailed worksheet, not a 3461/7501 filing, and the rule
 does not name it. Its status under the rule is therefore unclear; ask
@@ -192,3 +199,4 @@ Both share 11 core fields. Differences:
 [17] [Final rule — postal compliance date extended to 2027-01-20 (FR 2026-21600)](/sources/rule-postal-compliance-extension.md)
 [18] [NPRM — Low-Value Shipments (FR 2026-20650)](/sources/nprm-low-value-shipments.md)
 [19] [IFR — Heightened Requirements for Foreign Importers of Record (FR 2026-22735)](/sources/ifr-foreign-importers-of-record.md)
+[20] [CSMS # 70652318 — flexibility for initial implementation of the foreign-IOR IFR](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e)

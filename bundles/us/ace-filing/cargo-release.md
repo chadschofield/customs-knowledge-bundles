@@ -3,7 +3,7 @@ type: Process
 title: Cargo Release Filing (SE)
 description: The ACE Cargo Release (SE) transaction — record formats, business rules, the combined ISF + release dataset, validation/error codes, and disposition codes.
 tags: [cargo-release, se, abi, catair, entry, process]
-timestamp: 2026-12-02T21:00:00Z
+timestamp: 2026-12-15T18:00:00Z
 ---
 
 **ACE Cargo Release** (transaction **SE**, formerly "Simplified Entry") is
@@ -63,8 +63,10 @@ Later additions:
   update adds the rejects for the
   [foreign-IOR IFR](/sources/ifr-foreign-importers-of-record.md), and the
   field rules are in [Entry Summary Filing](/ace-filing/entry-summary-filing.md).
-  From 2027-01-05, a release filed by a foreign IOR without CTPAT
-  validation or a CTPAT broker can be rejected.
+  The rule lets ACE reject a release filed by a foreign IOR without CTPAT
+  validation or a CTPAT broker. Under CBP's phased enforcement
+  (CSMS # 70652318), the fields are required from 2027-01-05 but ACE
+  **warns instead of rejecting until 2027-05-05**.
 
 # Operational Notes
 
@@ -91,3 +93,4 @@ Later additions:
 [9] [CSMS # 70409426 — foreign-IOR CATAIRs (Cargo Release v41.1 SE-20), PROD 2027-01-05](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4325cd2)
 [10] [CSMS # 70449794 — cargo manifest/in-bond/entry status query guide for the foreign-IOR enhancement](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/432fa82)
 [11] [IFR — Heightened Requirements for Foreign Importers of Record (FR 2026-22735)](/sources/ifr-foreign-importers-of-record.md)
+[12] [CSMS # 70652318 — flexibility for initial implementation of the foreign-IOR IFR](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e)

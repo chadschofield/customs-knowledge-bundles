@@ -3,7 +3,7 @@ type: Process
 title: Entry Summary Filing (AE/AX)
 description: The technical side of filing CBP Form 7501 data — AE/AX record formats (rev 111 current, with Entry Type 13 and FY27 user fees), UC status notifications, the error dictionary, and census warning overrides.
 tags: [entry-summary, ae, ax, abi, catair, 7501, process]
-timestamp: 2026-12-02T21:00:00Z
+timestamp: 2026-12-15T18:00:00Z
 ---
 
 The **Entry Summary Create/Update (AE/AX)** CATAIR chapter defines the record
@@ -87,8 +87,11 @@ The current-capabilities chapter at the time of writing is the **September
   [foreign-IOR IFR](/sources/ifr-foreign-importers-of-record.md). Draft
   **rev 112** adds three fields to the **15-record**: **U.S. Importer of
   Record Indicator**, **Broker Acting as IOR Indicator** and **Principal on
-  Power of Attorney**. The ES Query (v28), the Error Dictionary (v56) and
-  the cargo-manifest/in-bond/entry-status query are updated to match. The
+  Power of Attorney**. The ES Query (v28), the Error Dictionary and
+  the cargo-manifest/in-bond/entry-status query are updated to match.
+  Error Dictionary **v57** (CERT 2026-12-03, PROD 2027-01-05;
+  CSMS # 70573802) adds validation **895 — US IOR RECORD INDICATOR
+  MISSING** and rewords **888 — US IOR RECORD MISSING**. The
   rules for the three fields, which also appear on Form 3461, come from
   CSMS # 70381183:
   - **U.S. IOR = Y** when the IOR, or the principal where a broker acts as
@@ -97,9 +100,14 @@ The current-capabilities chapter at the time of writing is the **September
     and IOR for a principal.
   - **Principal on POA** is required when a **non-CTPAT broker** acts as
     IOR. It is the principal's IOR number, linked to its 5106.
-  - From 2027-01-05, ACE **rejects** a foreign IOR filing without CTPAT
+  - The rule has ACE **reject** a foreign IOR filing without CTPAT
     validation or a CTPAT broker, and a non-CTPAT broker-as-IOR filing that
-    omits the principal.
+    omits the principal. Under CBP's **phased enforcement**
+    (CSMS # 70652318, 2026-12-11), the U.S./foreign IOR declaration is
+    required from 2027-01-05 but ACE returns **warnings instead of rejects
+    until 2027-05-05**. The message does not list which validations are
+    downgraded, so treat every foreign-IOR error as a hard reject from
+    2027-05-06 and fix warnings as they appear.
 - **Section 232 polysilicon minimum import prices** (CSMS # 70422566). Two
   new duty computation codes go into **Appendix F**:
   - **L** is a specific tariff equal to the difference between the entered
@@ -108,8 +116,20 @@ The current-capabilities chapter at the time of writing is the **September
   - **M** is a specific tariff equal to the applicable minimum import
     price.
 
-  CERT testing has used simulated, unofficial Chapter 99 lines since
-  2026-11-12. The duties are live from **2026-12-04**; see
+  The duties have been live since **2026-12-04** under production
+  headings **9903.45.40–.53** (CSMS # 70580692). Each covered line reports
+  an ad valorem heading (9903.45.40–.42) **and** a minimum-import-price
+  heading:
+  - **9903.45.43–.46** (importer certifies the first unaffiliated U.S.
+    sale will be at or above the floor): the duty is total minimum import
+    price minus entered value, or zero at or above the floor.
+  - **9903.45.47–.50** (no certification): the floor itself is the
+    specific rate.
+
+  Report the unit of measure (kg or watts) on both the Chapter 28/38/85
+  line and the Chapter 99 line. CBP's example: 1,000 W of cells entered at
+  $200 is $0.20/W against a $0.22/W floor, so the duty is $220 − $200 =
+  **$20**. Rates and scope are in
   [Tariff Actions](/tariff/tariff-actions-2025-2026.md).
 - **Rev 106–107** (2025) carried the FY26 customs user-fee adjustments and
   Global Business Identifier "Test" renaming.
@@ -190,3 +210,6 @@ number construction and duty computation formulas are in the
 [25] [IFR — Heightened Requirements for Foreign Importers of Record (FR 2026-22735)](/sources/ifr-foreign-importers-of-record.md)
 [26] [CSMS # 70422566 — polysilicon minimum import price testing; Appendix F codes L and M](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4329026)
 [27] [CSMS # 70435061 — HSU 2627: Section 301 China exclusion extensions](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/432c0f5)
+[28] [CSMS # 70573802 — ACE Error Dictionary v57: 895 added, 888 updated, PROD 2027-01-05](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434deea)
+[29] [CSMS # 70652318 — flexibility for initial implementation of the foreign-IOR IFR](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e)
+[30] [CSMS # 70580692 — Section 232 polysilicon filing guidance, headings 9903.45.40–.53](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434f9d4)

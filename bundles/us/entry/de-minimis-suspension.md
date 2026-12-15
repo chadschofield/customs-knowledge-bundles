@@ -3,7 +3,7 @@ type: Regulatory Change
 title: De Minimis Suspension
 description: The $800 duty-free de minimis exemption is suspended for all modes and countries, with statutory repeal effective 2027-07-01 — status, timeline, and surviving exemptions.
 tags: [de-minimis, section-321, postal, ecommerce, regulatory-change]
-timestamp: 2026-12-03T18:00:00Z
+timestamp: 2026-12-15T18:00:00Z
 ---
 
 The administrative *de minimis* exemption (19 U.S.C. 1321(a)(2)(C)) allowed
@@ -49,7 +49,7 @@ the low-value range is the $100 bona fide gift (below).
 | 2026-10-08 | **[Low-Value Shipments NPRM](/sources/nprm-low-value-shipments.md)**, the proposed permanent regime: electronic, bonded ET11; ET13 replaces the IMDW; Ch. 99 goods informally enterable up to $2,500; blanket formal-entry authority. Comments close **2026-12-07**. |
 | 2026-10-22 | The postal compliance cliff was **extended to 2027-01-20** ([91 FR 66638](/sources/rule-postal-compliance-extension.md)) on the day it was due; ET13 temporarily accepts filings without complete PGA data ([91 FR 66707](/sources/notice-entry-type-13-modification.md)). |
 | 2026-11-06 | **Foreign-IOR IFR** ([91 FR 69977](/sources/ifr-foreign-importers-of-record.md)) published under [EO 14411](/enforcement/eo-14411-enforcement.md). It does not impose the EO's informal-entry ban; it applies a CTPAT condition instead (next row). |
-| 2027-01-05 | Foreign IORs need CTPAT validation or a CTPAT broker for formal entry and for ET11/12/13 informal entry. Every entry declares U.S.-IOR status. |
+| 2027-01-05 | Foreign IORs need CTPAT validation or a CTPAT broker for formal entry and for ET11/12/13 informal entry. Every entry declares U.S.-IOR status. ACE warns instead of rejecting until 2027-05-05, and a CTPAT certified broker temporarily qualifies (CSMS # 70652318). |
 | 2027-01-20 | Postal compliance cliff: PGA / Ch. 98-99 / FTA mail must leave the IMDW for formal entry or ET13. |
 | 2027-07-01 | **Statutory repeal effective** — de minimis terminated by law. |
 
@@ -91,3 +91,4 @@ Type 11 filing (express carriers may decline to offer this due to cost), and
 [6] [NPRM — Low-Value Shipments (FR 2026-20650)](/sources/nprm-low-value-shipments.md)
 [7] [Notice — ET13 test modified to accept incomplete PGA data (FR 2026-21570)](/sources/notice-entry-type-13-modification.md)
 [8] [IFR — Heightened Requirements for Foreign Importers of Record (FR 2026-22735)](/sources/ifr-foreign-importers-of-record.md)
+[9] [CSMS # 70652318 — flexibility for initial implementation of the foreign-IOR IFR](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e)

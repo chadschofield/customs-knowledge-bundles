@@ -4,7 +4,7 @@ title: IFR — Heightened Requirements for Foreign Importers of Record
 description: CBP interim final rule (FR Doc 2026-22735, 91 FR 69977, CBP Dec. 26-19, published 2026-11-06; effective 2027-01-05) implementing EO 14411 §2 — new 19 CFR Part 110 U.S./foreign IOR test, CTPAT condition on foreign-IOR entry, broker verification duty.
 resource: https://www.federalregister.gov/d/2026-22735
 tags: [source, ifr, eo-14411, importer-of-record, ctpat, brokers, part-110]
-timestamp: 2026-12-02T21:00:00Z
+timestamp: 2026-12-15T18:00:00Z
 ---
 
 Interim final rule; request for comments. **FR Doc 2026-22735**, **91 FR
@@ -20,7 +20,23 @@ published 2026-11-06. It implements **§2 of [EO 14411](eo-14411.md)**
   verification duty until 2027-01-05. Brokers under enforcement action
   (CTPAT removal, 5106 revocation, SAM exclusion, filer-code suspension,
   license revocation proceedings) are ineligible.
-- **All brokers must comply by 2027-05-06.**
+- **All brokers must comply by 2027-05-06.** CBP's
+  [delayed-compliance page](https://www.cbp.gov/trade/strengthening-customs-enforcement/delayed-compliance)
+  says no extension will be granted past that date
+  ([CSMS # 70614528](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4357e00)).
+
+**Implementation flexibility** ([CSMS # 70652318](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e), 2026-12-11).
+This is enforcement posture, not an amendment; the rule text above is
+unchanged.
+
+- **Phased enforcement:** IORs must declare U.S. or foreign status from
+  2027-01-05, but ACE generates **warning messages until 2027-05-05**
+  instead of rejecting entries.
+- **Temporary CTPAT exemption for brokers:** foreign IORs may enter goods
+  through a broker that is **CTPAT certified or CTPAT validated**. CBP
+  will announce a cutoff date by which a broker must have submitted its
+  CTPAT application. As of 2026-12-15 neither the cutoff nor an end date
+  for the exemption had been published.
 
 **Regulatory text:**
 

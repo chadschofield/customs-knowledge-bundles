@@ -3,7 +3,7 @@ type: Regulatory Change
 title: Regulatory Watch
 description: Rolling record of recent operative CBP/CSMS announcements affecting this bundle — newest first; entries leave the list once fully absorbed into concepts and no longer time-critical.
 tags: [watch, csms, monitoring]
-timestamp: 2026-12-02T21:00:00Z
+timestamp: 2026-12-15T18:00:00Z
 ---
 
 Dated one-liners of recent regulatory and operational announcements — mostly
@@ -16,7 +16,7 @@ bulletin.
 
 # Watch List
 
-## 2027-01-05 → 05-06 — Foreign-IOR rule: CTPAT condition live 01-05, broker verification by 05-06
+## 2027-01-05 → 05-06 — Foreign-IOR rule: live 01-05 with phased enforcement, hard rejects after 05-05
 
 The EO 14411 §2 interim final rule
 ([91 FR 69977, CBP Dec. 26-19](/sources/ifr-foreign-importers-of-record.md),
@@ -30,12 +30,24 @@ published 2026-11-06) takes effect **2027-01-05**:
   if it is **CTPAT-validated** or uses a **CTPAT-validated broker**.
 - Every entry and summary **declares U.S.-IOR status**. A non-CTPAT broker
   acting as IOR names the principal on the POA.
-- **ACE:** three new 3461/7501 fields with rejects from 2027-01-05
-  (CSMS # 70381183). The ES rev 112 15-record and Cargo Release v41.1 SE-20
-  drafts have been in CERT since 2026-11-12 (CSMS # 70409426, # 70449794).
+- **ACE:** three new 3461/7501 fields from 2027-01-05 (CSMS # 70381183).
+  The ES rev 112 15-record and Cargo Release v41.1 SE-20 drafts have been
+  in CERT since 2026-11-12 (CSMS # 70409426, # 70449794). Error Dictionary
+  **v57** adds **895** (U.S. IOR record indicator missing) and rewords
+  **888**; PROD 2027-01-05 ([CSMS # 70573802](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434deea)).
+- **Flexibility announced 2026-12-11** ([CSMS # 70652318](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e)). The
+  rule text and the 01-05 effective date are unchanged, but:
+  - **Phased enforcement:** the U.S./foreign IOR declaration is still
+    required from 01-05, but ACE issues **warnings instead of rejects
+    until 2027-05-05**.
+  - **Temporary broker exemption:** a foreign IOR may use a broker that is
+    **CTPAT certified**, not only CTPAT validated. CBP will announce a
+    cutoff date by which the broker must have applied to CTPAT. No date
+    was posted on cbp.gov as of 2026-12-15.
 - **Brokers:** must verify each client's U.S.-IOR status (§ 111.29(a)(2)).
   Delayed-compliance requests close 2027-01-05, and **everyone must comply
-  by 2027-05-06**. Comments are due 2027-01-05.
+  by 2027-05-06**, with no further extensions
+  ([CSMS # 70614528](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4357e00)). Comments are due 2027-01-05.
 - **Deferred:** the outright informal-entry ban, which CBP will monitor
   and may adopt in the final rule, the bond and asset minimums, and the
   penalty floor.
@@ -56,6 +68,8 @@ Reflected in [EO 14411](/enforcement/eo-14411-enforcement.md),
 [Entry Summary Filing](/ace-filing/entry-summary-filing.md),
 [Cargo Release Filing](/ace-filing/cargo-release.md) and
 [5106 / MID](/ace-filing/importer-manufacturer-ids.md). Status: **watch**.
+Look for the CSMS that sets the broker CTPAT-application cutoff and says
+how long the certified-broker exemption lasts.
 
 Watch for:
 - the final version of the ES and cargo release CATAIRs before 01-05;
@@ -65,20 +79,26 @@ Watch for:
 - a separate bond, asset or penalty-floor rule;
 - the ANPRM's follow-on NPRM.
 
-## 2026-12-04 — Section 232 polysilicon duties: minimum import prices
+## 2026-12-04 — Section 232 polysilicon duties live: ad valorem plus minimum import price
 
-Proclamation 11052 duties take effect on **2026-12-04**
-(CSMS # 70422566). They are built on minimum import prices: **$21/kg**
-for polysilicon (2804.61.00) and **$0.22/W** for cells (8541.42.00). The
-duty is the shortfall below the floor, using new Appendix F duty
-computation codes **L** and **M**. The Chapter 99 lines open in CERT are
-simulated, and the production headings were not confirmed as of
-2026-12-02 (not in 2026HTSRev23). The anti-stockpiling import ban ends the
-same day. Reflected in
+Proclamation 11052 duties have applied since **2026-12-04**, and CBP's
+filing guidance ([CSMS # 70580692](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434f9d4)) confirms the production
+headings **9903.45.40–.53**, which are in 2026HTSRev24. Each covered line
+carries **two** Chapter 99 numbers:
+
+- an **ad valorem** duty of 15% (10% for UK goods; 15% combined with the
+  column 1 rate for the EU, Japan, South Korea, Switzerland, Liechtenstein
+  and Taiwan); and
+- a **minimum import price** duty: $21/kg polysilicon, $100/kg ingots and
+  doped wafers, $0.22/W cells, $0.38/W modules.
+
+The anti-stockpiling import ban ended the same day. Commerce published HTS
+clarifications ([91 FR 79933](https://www.federalregister.gov/d/2026-24712))
+and onshoring-agreement procedures
+([91 FR 80146](https://www.federalregister.gov/d/2026-24863)). Reflected in
 [Tariff Actions 2025–2026](/tariff/tariff-actions-2025-2026.md) and
 [Entry Summary Filing](/ace-filing/entry-summary-filing.md). Status:
-**watch**. Look for the production headings in a CSMS, an HSU or HTS Rev
-24.
+**absorbed**.
 
 ## 2026-12-17 — Auto-parts offset license: new format
 
