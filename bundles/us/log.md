@@ -1,5 +1,9 @@
 # US Bundle Update Log
 
+## 2026-12-21
+
+* **Update**: Auto-refreshed the eCFR Title 19 XML to point-in-time 2026-12-17 (latest amendment 2026-12-07).
+
 ## 2026-12-15
 
 * **Triage**: Worked the 12-item queue: 10 CSMS messages (2026-12-02 → 12-11) and 2 Federal Register documents. The headline is CBP's **flexibility for the foreign-IOR rule** ([CSMS # 70652318](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e), 2026-12-11; confirmed on cbp.gov the same week). The bundle said ACE would reject non-compliant foreign-IOR filings from 2027-01-05 and that only a CTPAT-validated broker would do.
