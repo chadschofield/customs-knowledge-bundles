@@ -1,5 +1,9 @@
 # US Bundle Update Log
 
+## 2026-12-28
+
+* **Update**: Auto-refreshed the eCFR Title 19 XML to point-in-time 2026-12-22 (latest amendment 2026-12-07).
+
 ## 2026-12-21
 
 * **Update**: Auto-refreshed the eCFR Title 19 XML to point-in-time 2026-12-17 (latest amendment 2026-12-07).
